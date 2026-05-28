@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Często zadawane pytania</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="top-bg"></div>
+
+  <div class="card">
+
+    <div class="title">
+      <span>✦</span>
+      <h1>FAQs</h1>
+    </div>
+
+    <!-- FAQ 1 -->
+    <div class="faq active">
+
+      <div class="question">
+        <span>Czym jest Frontend Mentor i w jaki sposób może mi pomóc?</span>
+        <div class="icon">−</div>
+      </div>
+
+      <div class="answer">
+        Frontend Mentor oferuje realistyczne zadania programistyczne, które pomagają
+        programistom doskonalić umiejętności w zakresie tworzenia stron internetowych poprzez realizację projektów
+        z wykorzystaniem HTML, CSS i JavaScript.
+      </div>
+
+    </div>
+
+    <!-- FAQ 2 -->
+    <div class="faq">
+
+      <div class="question">
+        <span>Czy Frontend Mentor jest bezpłatny?</span>
+        <div class="icon">+</div>
+      </div>
+
+      <div class="answer">
+        Tak! Wiele wyzwań jest bezpłatnych i dostępnych dla wszystkich.
+      </div>
+
+    </div>
+
+    <!-- FAQ 3 -->
+    <div class="faq">
+
+      <div class="question">
+        <span>Czy mogę wykorzystać projekty z Frontend Mentor w moim portfolio?</span>
+        <div class="icon">+</div>
+      </div>
+
+      <div class="answer">
+        Oczywiście. Projekty świetnie nadają się do budowania portfolio.
+      </div>
+
+    </div>
+
+    <!-- FAQ 4 -->
+    <div class="faq">
+
+      <div class="question">
+        <span>Jak mogę uzyskać pomoc, jeśli utknąłem na jakimś zadaniu?</span>
+        <div class="icon">+</div>
+      </div>
+
+      <div class="answer">
+        Możesz zapytać społeczność lub poszukać rozwiązań w Internecie.
+      </div>
+
+    </div>
+
+  </div>
+
+  <script>
+
+    const faqs = document.querySelectorAll(".faq");
+
+    faqs.forEach(faq => {
+
+      const question = faq.querySelector(".question");
+      const icon = faq.querySelector(".icon");
+
+      question.addEventListener("click", () => {
+
+        faq.classList.toggle("active");
+
+        if(faq.classList.contains("active")){
+          icon.textContent = "−";
+        } else {
+          icon.textContent = "+";
+        }
+
+      });
+
+    });
+
+  </script>
+
+</body>
+</html>
